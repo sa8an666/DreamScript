@@ -1,5 +1,7 @@
 # Dream Script Backend
 
+> Rakshit Panwar ([@sa8an666](https://github.com/sa8an666)) and Krish Pandit ([@m1ssmee](https://github.com/m1ssmee)) worked on this project together.
+
 A Flask-based backend API for journaling, analyzing, and exploring dreams. This project provides endpoints for storing dream entries, performing NLP analysis (type detection, sentiment, symbol extraction), calculating 'Dream DNA', looking up symbol meanings, generating reflections, and more.
 
 ## Features
@@ -32,8 +34,8 @@ A Flask-based backend API for journaling, analyzing, and exploring dreams. This 
 
 1.  **Clone the Repository:**
     ```bash
-    git clone [https://github.com/your-username/dream-decoder-backend.git](https://github.com/your-username/dream-decoder-backend.git) # Replace with your repo URL
-    cd dream-decoder-backend
+    git clone https://github.com/sa8an666/DreamScript.git
+    cd DreamScript
     ```
 
 2.  **Create and Activate Virtual Environment:**
